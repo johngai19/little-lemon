@@ -1,0 +1,499 @@
+/* Little Lemon styles, following the brand style guide:
+   Primary green #495E57, primary yellow #F4CE14, secondary peach
+   #EE9972, highlight #FBDABB, light grey #EDEFEE, dark #333333.
+   Display type: Markazi Text. Body type: Karla. */
+
+:root {
+  --green: #495e57;
+  --yellow: #f4ce14;
+  --peach: #ee9972;
+  --light-peach: #fbdabb;
+  --grey: #edefee;
+  --dark: #333333;
+  --white: #ffffff;
+  --error: #b3261e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Karla", sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--dark);
+  background-color: var(--white);
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Markazi Text", serif;
+  font-weight: 500;
+  line-height: 1.1;
+  margin: 0 0 0.5rem;
+}
+
+h1 {
+  font-size: 4rem;
+}
+
+h2 {
+  font-size: 2.5rem;
+}
+
+h3 {
+  font-size: 1.5rem;
+}
+
+p {
+  margin: 0 0 1rem;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: var(--dark);
+}
+
+.container {
+  max-width: 56rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+.button {
+  display: inline-block;
+  background-color: var(--yellow);
+  color: var(--dark);
+  font-family: "Karla", sans-serif;
+  font-weight: 800;
+  font-size: 1rem;
+  text-decoration: none;
+  text-align: center;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 1rem;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: var(--peach);
+}
+
+.button:disabled {
+  background-color: var(--grey);
+  color: #777777;
+  cursor: not-allowed;
+}
+
+:focus-visible {
+  outline: 3px solid var(--yellow);
+  outline-offset: 2px;
+}
+
+/* Header */
+.site-header {
+  background-color: var(--white);
+  padding: 1rem 0;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+}
+
+.logo-mark {
+  width: 3rem;
+  height: 3rem;
+}
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+}
+
+.logo-name {
+  font-family: "Markazi Text", serif;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--green);
+}
+
+.logo-city {
+  font-size: 0.75rem;
+  letter-spacing: 0.25rem;
+  text-transform: uppercase;
+  color: var(--dark);
+}
+
+.site-header nav ul {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  flex-wrap: wrap;
+}
+
+.site-header nav a {
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.site-header nav a:hover {
+  color: var(--green);
+  text-decoration: underline;
+}
+
+/* Hero */
+.hero {
+  background-color: var(--green);
+  color: var(--white);
+  padding: 2.5rem 0;
+}
+
+.hero-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.hero h1 {
+  color: var(--yellow);
+  margin-bottom: 0;
+}
+
+.hero h2 {
+  color: var(--white);
+}
+
+.hero-image {
+  border-radius: 1rem;
+  width: 100%;
+  height: 20rem;
+  object-fit: cover;
+}
+
+/* Specials */
+.specials {
+  padding: 3rem 0;
+}
+
+.specials-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.specials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.special-card {
+  background-color: var(--grey);
+  border-radius: 1rem 1rem 0 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.special-card img {
+  width: 100%;
+  height: 12rem;
+  object-fit: cover;
+}
+
+.special-body {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.special-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+
+.special-price {
+  color: var(--peach);
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.order-link {
+  font-weight: 700;
+  margin-top: auto;
+}
+
+/* Testimonials */
+.testimonials {
+  background-color: var(--light-peach);
+  padding: 3rem 0;
+}
+
+.testimonials h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+}
+
+.testimonial-card {
+  background-color: var(--white);
+  border-radius: 1rem;
+  padding: 1.25rem;
+}
+
+.stars {
+  color: var(--yellow);
+  font-size: 1.25rem;
+  letter-spacing: 0.1rem;
+  margin-bottom: 0.5rem;
+  text-shadow: 0 0 1px var(--dark);
+}
+
+.testimonial-person {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  background-color: var(--green);
+  color: var(--white);
+  font-weight: 800;
+}
+
+/* About */
+.about {
+  padding: 3rem 0;
+}
+
+.about-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.about h2 {
+  color: var(--green);
+  margin-bottom: 0;
+}
+
+.about-image {
+  border-radius: 1rem;
+  width: 100%;
+  height: 20rem;
+  object-fit: cover;
+}
+
+/* Booking page */
+.booking-page {
+  background-color: var(--grey);
+  padding: 3rem 0;
+}
+
+.booking-page-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.booking-form {
+  background-color: var(--white);
+  border-radius: 1rem;
+  padding: 2rem;
+  display: grid;
+  gap: 1.25rem;
+}
+
+.booking-form h2 {
+  color: var(--green);
+}
+
+.form-field {
+  display: grid;
+  gap: 0.375rem;
+}
+
+.form-field label {
+  font-weight: 700;
+}
+
+.form-field input,
+.form-field select {
+  font-family: "Karla", sans-serif;
+  font-size: 1rem;
+  padding: 0.625rem 0.75rem;
+  border: 1px solid #999999;
+  border-radius: 0.5rem;
+  background-color: var(--white);
+  width: 100%;
+}
+
+.field-error {
+  color: var(--error);
+  font-size: 0.875rem;
+  margin: 0;
+}
+
+.booking-slots {
+  background-color: var(--white);
+  border-radius: 1rem;
+  padding: 2rem;
+}
+
+.booking-slots h3 {
+  color: var(--green);
+}
+
+.booking-slots ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.booking-slots li {
+  background-color: var(--grey);
+  border-radius: 0.5rem;
+  padding: 0.375rem 0.75rem;
+  font-weight: 700;
+}
+
+/* Confirmation */
+.confirmed {
+  padding: 4rem 0;
+  text-align: center;
+}
+
+.confirmed-inner {
+  max-width: 36rem;
+}
+
+.confirmed-icon {
+  font-size: 3rem;
+  color: var(--green);
+  margin-bottom: 0;
+}
+
+.confirmed h2 {
+  color: var(--green);
+}
+
+/* Footer */
+.site-footer {
+  background-color: var(--green);
+  color: var(--white);
+  padding: 2.5rem 0 1rem;
+}
+
+.site-footer a {
+  color: var(--white);
+}
+
+.site-footer h3 {
+  color: var(--yellow);
+}
+
+.footer-inner {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+
+.site-footer ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.375rem;
+}
+
+.site-footer address {
+  font-style: normal;
+}
+
+.copyright {
+  text-align: center;
+  margin: 2rem 0 0;
+  font-size: 0.875rem;
+}
+
+/* Responsive layout */
+@media (max-width: 44rem) {
+  h1 {
+    font-size: 3rem;
+  }
+
+  .hero-inner,
+  .about-inner,
+  .booking-page-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-image,
+  .about-image {
+    height: 14rem;
+  }
+
+  .specials-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .testimonials-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer-inner {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+}
