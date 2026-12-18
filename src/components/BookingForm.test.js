@@ -65,7 +65,7 @@ test("rejects a guest count outside 1 to 10", () => {
   fireEvent.change(guestsInput, { target: { value: "0" } });
   fireEvent.blur(guestsInput);
   expect(screen.getByRole("alert")).toHaveTextContent(
-    "Please enter a number of guests between 1 and 10."
+    "A table needs at least 1 guest."
   );
 });
 
